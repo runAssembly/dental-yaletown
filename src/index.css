@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Open Sauce One font */
+body {
+  font-family: 'Open Sauce One', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Custom scrollbar hide */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
